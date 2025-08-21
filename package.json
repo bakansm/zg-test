@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@0glabs/0g-serving-broker": "^0.3.1",
+    "@0glabs/0g-ts-sdk": "^0.3.0",
+    "@types/crypto-js": "4.2.2",
+    "crypto-js": "4.2.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
